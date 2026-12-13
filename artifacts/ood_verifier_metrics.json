@@ -1,0 +1,15 @@
+{
+  "accuracy": 0.978698224852071,
+  "balanced_accuracy": 0.9851485148514851,
+  "precision_rice_leaf": 1.0,
+  "recall_rice_leaf": 0.9702970297029703,
+  "f1_rice_leaf": 0.9849246231155779,
+  "non_rice_false_accept_rate": 0.0,
+  "rice_leaf_false_reject_rate": 0.0297029702970297,
+  "roc_auc": 0.9997514395791044,
+  "tn_non_rice_rejected": 239,
+  "fp_non_rice_accepted": 0,
+  "fn_rice_rejected": 18,
+  "tp_rice_accepted": 588,
+  "test_samples": 845
+}

@@ -1,0 +1,34 @@
+{
+  "project_name": "BanglaRiceLeaf",
+  "dataset_name": "BanglaRiceLeaf",
+  "class_names": [
+    "Bacterial Leaf Blight (BLB)",
+    "Bacterial Leaf Streak (BLS)",
+    "Healthy Leaf",
+    "Leaf Blast",
+    "Sheath Blight"
+  ],
+  "class_to_idx": {
+    "Bacterial Leaf Blight (BLB)": 0,
+    "Bacterial Leaf Streak (BLS)": 1,
+    "Healthy Leaf": 2,
+    "Leaf Blast": 3,
+    "Sheath Blight": 4
+  },
+  "cnn_architecture": "MobileNetV3-Small",
+  "cnn_image_size": 160,
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "ml_margin_threshold": 0.21933734886361755,
+  "cnn_confidence_threshold": 0.6420161128044128,
+  "cnn_similarity_threshold": 0.5735400915145874,
+  "ood_note": "Best-effort rejection calibrated on in-distribution validation data. No separate non-rice negative dataset was supplied; rejection is not guaranteed."
+}

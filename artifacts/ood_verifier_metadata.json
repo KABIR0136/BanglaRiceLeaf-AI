@@ -1,0 +1,58 @@
+{
+  "verifier_name": "BanglaRiceLeaf Binary Input Verifier",
+  "version": 1,
+  "positive_class": "Rice Leaf",
+  "positive_label": 1,
+  "negative_class": "Non-Rice Image",
+  "negative_label": 0,
+  "threshold": 0.9071723394045128,
+  "threshold_selection": "Highest validation threshold preserving at least 98% Rice Leaf recall (target)",
+  "target_validation_rice_recall": 0.98,
+  "backbone": "Existing frozen BanglaRiceLeaf MobileNetV3-Small embedding",
+  "cnn_image_size": 160,
+  "class_names": [
+    "Bacterial Leaf Blight (BLB)",
+    "Bacterial Leaf Streak (BLS)",
+    "Healthy Leaf",
+    "Leaf Blast",
+    "Sheath Blight"
+  ],
+  "dataset_counts": {
+    "rice_train": 2828,
+    "rice_validation": 606,
+    "rice_test": 606,
+    "negative_user_total": 14,
+    "negative_plantdoc_total": 2561,
+    "negative_coco_total": 0,
+    "negative_train": 1985,
+    "negative_validation": 351,
+    "negative_test": 239
+  },
+  "validation_metrics": {
+    "accuracy": 0.9843260188087775,
+    "balanced_accuracy": 0.9858255056274858,
+    "recall_rice_leaf": 0.9801980198019802,
+    "non_rice_false_accept_rate": 0.008547008547008548
+  },
+  "test_metrics": {
+    "accuracy": 0.978698224852071,
+    "balanced_accuracy": 0.9851485148514851,
+    "precision_rice_leaf": 1.0,
+    "recall_rice_leaf": 0.9702970297029703,
+    "f1_rice_leaf": 0.9849246231155779,
+    "non_rice_false_accept_rate": 0.0,
+    "rice_leaf_false_reject_rate": 0.0297029702970297,
+    "roc_auc": 0.9997514395791044,
+    "tn_non_rice_rejected": 239,
+    "fp_non_rice_accepted": 0,
+    "fn_rice_rejected": 18,
+    "tp_rice_accepted": 588,
+    "test_samples": 845
+  },
+  "limitations": "Best-effort OOD gate. It cannot guarantee rejection of every unseen non-rice image. Continue testing with new real-world rice and non-rice images.",
+  "sources": {
+    "PlantDoc": "geraldmc/plantdoc-full (PlantDoc, Singh et al. 2020; CC BY 4.0 dataset card; verify original image rights before redistribution)",
+    "COCO": "COCO 2017 validation images (use subject to original image licenses and COCO terms)",
+    "User": "Project-owner supplied negative examples"
+  }
+}
